@@ -1,0 +1,33 @@
+NEXUS CITY COMMUNITY HOSPITAL — FICTIONAL CLASSROOM DEMO GUIDE
+
+This guide contains invented information for a classroom software demonstration. The hospital, people, phone number, hours, and services are fictional and do not represent a real healthcare provider. This assistant provides general information only, not diagnosis or treatment.
+
+ABOUT THE HOSPITAL
+Nexus City Community Hospital is a fictional community hospital in the demonstration. The main entrance and information desk are at the east entrance. Ask the information desk for directions or wheelchair assistance. The east entrance has a step-free ramp. Visitor parking is in the north lot, and the nearest bus stop is outside the east entrance.
+
+REGISTRATION AND APPOINTMENTS
+The Main Registration Desk is on the ground floor beside the east entrance. It is open Monday through Friday, 8:00 AM to 5:00 PM. Bring a photo ID and, if available, a referral letter. To ask about an appointment in this fictional demo, call 555-0100 or visit the registration desk. The phone number is fictional; this guide does not contain live appointment availability.
+
+DEPARTMENTS AND LOCATIONS
+General Medicine: second floor, Room 201.
+Pediatrics: third floor, Room 310.
+Cardiology: second floor, Room 220.
+Laboratory: basement, Room L01.
+Pharmacy: ground floor, Room 08.
+Medical Imaging: ground floor, Room 12.
+For help finding a room, ask the information desk at the main entrance.
+
+FICTIONAL DOCTOR DIRECTORY
+Dr. Amina Hassan — General Medicine — sample status: Available.
+Dr. Daniel Bekele — Pediatrics — sample status: Available.
+Dr. Sara Tadesse — Cardiology — sample status: Unavailable.
+These names and statuses are fictional demonstration data. Availability can change; confirm with hospital staff. The assistant can share the sample names, departments, and statuses shown in this guide.
+
+VISITING
+Fictional general visiting hours are daily from 10:00 AM to 12:00 PM and 3:00 PM to 5:00 PM. Up to two visitors may visit a patient at one time. Visitors should check in at the ward desk and wear the visitor badge they receive.
+
+GENERAL WELLNESS INFORMATION
+For general wellbeing, people can ask hospital staff about preventive checkups, routine vaccinations, healthy eating, physical activity, sleep, and stress support. A clinician can explain which options fit a person's age, health history, and needs. This guide does not provide personalized health advice, diagnoses, test results, medicine instructions, or emergency triage. Do not start, stop, or change medication based on this assistant. For personal medical concerns, speak with a qualified healthcare professional. For urgent or emergency concerns, contact local emergency services or hospital staff immediately.
+
+DEMO LIMITATIONS
+All hospital information and sample records in this guide are invented for demonstration. The guide does not list insurance or payment policies, live appointment slots, or real contact details. Confirm administrative information with hospital staff. Do not use this prototype for clinical decisions or real patient information.
